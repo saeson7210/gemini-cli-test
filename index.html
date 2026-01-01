@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header class="app-header">
+            <h1>Daily Tasks</h1>
+            <p id="status-text">오늘의 할 일을 관리해보세요.</p>
+        </header>
+
+        <main class="todo-container">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="할 일을 입력하고 Enter를 누르세요" aria-label="할 일 입력">
+                <button id="add-btn" aria-label="할 일 추가">
+                    <span class="btn-icon">+</span>
+                </button>
+            </div>
+
+            <ul id="todo-list" class="todo-list">
+                <!-- 자바스크립트로 리스트 아이템이 렌더링 됩니다 -->
+            </ul>
+
+            <div class="todo-footer">
+                <span id="items-left">0 items left</span>
+                <button id="clear-completed" class="text-btn">완료 항목 삭제</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
